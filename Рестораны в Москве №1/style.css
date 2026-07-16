@@ -1,0 +1,63 @@
+.poisk {
+    border: none;
+    border-bottom: 2px solid #6d6d6d;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+.chek {
+    color: #626262;
+    font-size: 14px
+}
+.time {
+    font-size: 14px;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+.card-img-top {
+    width: 100%;
+    height: 250px;        /* Задайте нужную высоту */
+    object-fit: cover;    /* Картинка обрезается, но сохраняет пропорции */
+}
+footer {
+    color: #262626;
+    flex-shrink: 0 !important;
+}
+.green {
+    color: green;
+}
+body {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 100vh !important;
+}
+
+main {
+  flex: 1 0 auto !important;
+}
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99;
+  display: none;          /* ← добавить эту строку */
+}
+
+#backToTop.visible {
+  display: flex;          /* показываем, когда есть класс visible */
+}
+.zagalovok {
+    background-image: url("Restaurant/image.avif");
+    background-size: cover;
+    background-position: center;
+}
+.traktir {
+    display: flex;
+    justify-content: space-around;
+}
