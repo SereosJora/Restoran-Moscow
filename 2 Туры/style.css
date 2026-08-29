@@ -1,0 +1,295 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    width: 100%;
+    box-sizing: border-box;
+    background-color: beige;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal; 
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 360px;
+    align-items: center; 
+    position: relative; 
+}
+.menu__ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+.menu__li {
+    margin-left: 10px;
+}
+.menu__link {
+    text-decoration: none;
+    color: black;
+    position: relative;  
+}
+.menu_anim::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;            /* положение под текстом */ 
+    width: 0;                /* начальная ширина 0 — линия скрыта */
+    height: 2px;
+    background-color: #05a88d;
+    transition: width 0.4s ease;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.menu_anim:hover::after {
+    width: 100%;
+}
+.menu__link:hover {
+    color: #05a88d;
+}
+.menu__signup {
+    color: #05a88d;
+    margin-right: 20px;
+    padding: 5px 10px;           /* задаём отступы заранее */
+    border: 2px solid transparent;
+}
+.menu__signup:hover {
+    border-radius: 5px;
+    border: 2px solid #05a88d;
+}
+.menu__login {
+    color: #05a88d;
+    padding: 5px 10px;           /* задаём отступы заранее */
+    border: 2px solid transparent;
+}
+.menu__login:hover {
+    border-radius: 5px;
+    border: 2px solid #05a88d;
+
+}
+.reg__link {
+    text-decoration: none;
+    color: #05a88d;
+}
+.company {
+    color: #05a88d;
+    font-weight: bold;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);    /* смещаем на половину своей ширины */
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #15638F;
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    max-width: 360px;
+    background: #ffffff;
+    border-radius: 16px; 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 10px 0px 0px;
+    transition: 
+        height 1s,
+        width 1s,
+        border-radius 1s;
+}
+img:hover {
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    width: 150%;
+    height: 150%;
+    border-radius: 20px 20px 20px 0px;
+}
+.card__content {
+    padding: 5px;
+}
+.card__title {
+    width: 100%;
+    height: 30px;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: bold;
+
+}
+.card__text {
+    width: 100%;
+    height: 100px;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.card__btn {
+    padding: 8px 28px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #2797B2;
+    border: 2px solid #2797B2;
+    border-radius: 50px;
+    text-align: center;
+    cursor: pointer;
+    transition: 
+        height 1s,
+        width 1s,
+        background-color 1s, 
+        border-color 1s, 
+        transform 1s, 
+        font-size 1s, 
+        border-radius 1s;
+    padding-bottom: 10px;
+    width: 120px;
+    height: 35px;
+}
+.card__btn:hover {
+    width: 160px;
+    height: 47px;
+    font-size: 19px;
+    border-radius: 60px;
+    background-color: #1f7a8f;
+    border-color: #1f7a8f;
+    filter: drop-shadow(0px 4px 4px rgba(0,0,0,0.25));
+}
+.footer {
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    background-color: #05A88D;
+}
+.logo {
+    color: #F1E67D;
+    width: 131px;
+    height: 34px;
+    font-family: Exo 2;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    padding: 20px 0;
+    text-decoration: none;
+    transition: 
+        text-decoration 1s;
+}
+.phone {
+    color: #F1E67D;
+    width: 226px;
+    height: 30px;
+    font-family: Exo 2;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    padding: 20px 0;
+    text-decoration: none;
+}
+.text {
+    width: 437px;
+    height: 46px;
+    font-family: Exo 2;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    padding: 20px 0;
+    color: white;
+}
+.contact {
+    width: 160px;
+    height: 17px;
+    font-family: Exo 2;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    padding: 20px 0;
+    color: white;
+}
+.address {
+    width: 189px;
+    height: 21px;
+    font-family: Exo 2;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    padding: 20px 0;
+    color: white;
+}
+.footer_bottom {
+    font-family: Exo 2;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    width: 198px;
+    height: 14px;
+    padding: 30px 360px;
+    color: white;
+}
+.fooder__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 360px;
+}
+hr {
+    width: 70%;
+    height: 2px;
+    border: none;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    margin: 20px auto;
+}
+.right {
+    text-align: right;
+}
+.footer-link {
+    position: relative;           /* 👈 Важно! Чтобы псевдоэлемент привязывался к ссылке */
+    text-decoration: none;        /* убираем стандартное подчёркивание */
+    display: inline-block;        /* чтобы ссылка не разрывалась, и линия была под текстом */
+    color: #F1E67D;
+}
+
+/* 2. Общий псевдоэлемент для всех ссылок */
+.footer-link::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;                /* чуть ниже текста */
+    height: 1px;                /* толщина линии */
+    background-color: #F1E67D;  /* цвет линии (можешь изменить на другой) */
+    left: 50%;                 /* старт из центра */
+    width: 0;
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+/* 3. При наведении линия выезжает на всю ширину */
+.footer-link:hover::after {
+    width: 100%;                /* теперь линия видна полностью */
+}
