@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.head {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 360px;
+    background-color: wheat;
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.head_title {
+    color: black;
+    font-weight: bold;
+}
+.head_ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+.head_link {
+    text-decoration: none;
+    margin: 0 10px;
+    color: black;
+    position: relative;
+}
+.head_link::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;            /* положение под текстом */ 
+    width: 0;                /* начальная ширина 0 — линия скрыта */
+    height: 2px;
+    background-color: rgb(71, 71, 224);
+    transition: width 0.4s ease;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.head_link:hover::after {
+    width: 100%;
+}
+.head_link:hover {
+    color: rgb(61, 61, 207);
+}
+main {
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.title {
+    background-image: url("1.jpg");
+    background-size: cover;
+    height: 600px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.title::after {
+    content: '';            /* обязательный атрибут для псевдоэлемента */
+    display: block;         /* чтобы можно было задать ширину/высоту */
+    width: 130px;            /* ширина полоски (можно менять) */
+    height: 4px;            /* толщина */
+    background-color: #6b655e;  /* оранжевый цвет (под ваш стиль) */
+    border-radius: 2px;     /* скругление концов (опционально) */
+    margin-top: 15px;       /* отступ от текста до полоски */
+}
+.title_block {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.block_one {
+    display: flex;
+    justify-content: center;
+    padding: 40px 400px;
+    gap: 20px;
+}
+.img_block_one {
+    width: 100%;
+    height: 300px;
+    border-radius: 18px; 
+}
+.text_block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.block_two {
+    background-color: rgb(158, 158, 158);
+}
+.title_block_blog {
+    padding: 20px;
+    text-align: center;
+}
+.block_two_one {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.one, .two, .free{
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    height: 474px;
+    background: #ffffff;
+    border-radius: 16px; 
+}
+.img_block {
+    width: 320px;
+    height: 430px;
+    margin: 24px 20px;
+    border-radius: 18px; 
+    transition: transform 1s ease;
+
+}
+.img_block:hover {
+    transform: scale(1.1);
+}
+.title_block_bl {
+    text-align: left;
+    font-weight: bold;
+    padding: 10px;
+}
+.text_block_bl {
+    padding: 10px;
+}
+
+.footer {
+    background-color: #817070;
+}
+.footer_main {
+    padding: 40px 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.sub {
+    color: white;
+    transition: transform 1s ease;
+}
+.sub:hover {
+    color: rgb(190, 190, 190);
+    transform: scale(1.1);
+}
+.btn_email {
+    border: 2px solid #feffff;
+    padding: 10px;
+    transition: transform 1s ease;
+}
+.btn_email:hover {
+    color: rgb(190, 190, 190);
+    transform: scale(1.1);
+}
+.submit {
+    background-color: white;
+    font-weight: bold;
+    padding: 10px;
+    transition: transform 1s ease;
+}
+.submit:hover {
+    background-color: rgb(201, 199, 199);
+    transform: scale(1.2);
+}
+.email {
+    text-decoration: none;
+    color: white;
+}
+.submit2 {
+    text-decoration: none;
+    color: #817070;
+}
+.corp {
+    text-align: center;
+    margin: 20px;
+}
